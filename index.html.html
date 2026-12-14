@@ -42,7 +42,8 @@
     "github": "Rishiraj1308",
     "curocityUrl": "https://curocity.vercel.app/",
     "bookingUrl": "",
-    "loomUrl": ""
+    "loomUrl": "",
+    "webhookUrl": "https://script.google.com/macros/s/AKfycbxta0dMOHlAzAWgFyNzvkM1ongBkkotMph6ezGHn7V9AAozavZtZJRHgL2gMmdAbLoJ/exec"
   },
   "defaultTheme": "DOOM",
   "visuals": {
@@ -555,21 +556,26 @@
       <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-6 max-w-[560px] space-y-5 sm:space-y-6">
           <div class="flex flex-wrap items-center gap-2">
+            <!-- Dynamic ?for=CompanyName Personalization Badge -->
+            <span id="hero-company-badge" class="hidden items-center gap-1.5 px-3.5 py-1.5 rounded-full font-mono text-[10px] sm:text-[11px] font-bold tracking-wider uppercase border" style="background: rgba(212, 175, 55, 0.16); border-color: rgba(212, 175, 55, 0.55); color: var(--accent-gold);">
+              <span>★</span>
+              <span id="hero-company-text">PREPARED FOR PARTNER</span>
+            </span>
             <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full pill-btn font-mono text-[10px] sm:text-[11px] font-semibold tracking-wider uppercase text-t-primary">
               <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-              <span id="hero-status-badge">LATVERIAN EXECUTION PROTOCOL &middot; OPEN FOR OPS</span>
+              <span id="hero-status-badge">NEW MASK. SAME EXECUTION. &middot; DELHI NCR / REMOTE</span>
             </span>
             <span id="hero-eyebrow" class="inline-flex items-center px-3 py-1.5 rounded-full pill-btn font-mono text-[10px] sm:text-[11px] uppercase tracking-wider text-t-accent font-semibold">
-              ACT I &middot; THE IRON MANDATE
+              ACT I &middot; WHEN SYSTEMS FAIL
             </span>
           </div>
 
           <div class="space-y-4">
             <h1 id="hero-headline" class="heading-display fluid-hero-title font-extrabold tracking-tight text-t-primary">
-              Order from operational chaos. Systems that ship.
+              Chaos doesn&rsquo;t fix itself. I build the order.
             </h1>
             <p id="hero-subheadline" class="text-sm sm:text-base lg:text-lg text-t-secondary max-w-2xl leading-relaxed">
-              Six years commanding real-world business operations, vendor armies, and P&amp;L—now fused with AI-accelerated engineering to forge production MVPs without waiting for a dev squad.
+              Six years on the ground taught me one rule: strategy means nothing if it doesn&rsquo;t ship. Now I pair real-world ops with AI stacks to build what others only talk about.
             </p>
           </div>
 
@@ -583,7 +589,7 @@
           <!-- Primary CTAs -->
           <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1">
             <a href="#curocity" class="btn-primary touch-target px-5 sm:px-6 rounded-full text-xs sm:text-sm inline-flex items-center gap-2">
-              <span id="cta-primary-label">Explore CuroCity</span>
+              <span id="cta-primary-label">Inspect the Proof</span>
               <span>&rarr;</span>
             </a>
             <button type="button" data-open-resume class="pill-btn touch-target px-5 rounded-full text-xs sm:text-sm font-semibold inline-flex items-center gap-2">
@@ -618,7 +624,7 @@
             </div>
             <div class="glass-card rounded-xl px-3.5 py-3">
               <div class="font-extrabold text-base sm:text-lg text-t-gold">6 Verticals</div>
-              <div id="metric-label-3" class="font-mono text-[9px] uppercase tracking-wider text-t-muted mt-0.5">CuroCity Shipped</div>
+              <div id="metric-label-3" class="font-mono text-[9px] uppercase tracking-wider text-t-muted mt-0.5">Verticals Shipped</div>
             </div>
             <div class="glass-card rounded-xl px-3.5 py-3">
               <div class="font-extrabold text-base sm:text-lg text-t-primary">0 &rarr; 1</div>
@@ -635,8 +641,8 @@
       <div class="max-w-6xl mx-auto space-y-10 reveal-up">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div class="max-w-2xl space-y-2">
-            <p id="sec-ai-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">01 &middot; CUROCITY PROTOCOL</p>
-            <h2 id="sec-ai-title" class="heading-display fluid-section-title font-bold text-t-primary">Shipped, Not Just Prompted</h2>
+            <p id="sec-ai-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">ACT II &middot; PROOF OVER PROMISES</p>
+            <h2 id="sec-ai-title" class="heading-display fluid-section-title font-bold text-t-primary">Everyone talks AI. Very few ship.</h2>
             <p class="text-sm sm:text-base text-t-secondary">Flagship Case Study: <strong>CuroCity</strong> — Operations Builder using AI stacks (Next.js 14, TypeScript, Firebase, React Leaflet, Cursor, Antigravity) to ship production MVPs without a traditional dev team.</p>
           </div>
           <div class="flex flex-wrap items-center gap-2.5">
@@ -644,10 +650,10 @@
               <span>Launch CuroCity Live</span>
               <span>&nearr;</span>
             </a>
-            <a href="https://github.com/Rishiraj1308/Curocity-the-Urban-ecosystem-ai" target="_blank" rel="noopener noreferrer" class="pill-btn touch-target px-4 rounded-full text-xs font-semibold text-t-primary inline-flex items-center gap-1.5">
-              <span>GitHub Repo</span>
-              <span>&nearr;</span>
-            </a>
+            <span class="pill-btn touch-target px-4 rounded-full font-mono text-[11px] font-semibold text-t-secondary inline-flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+              <span>Private Repo &middot; Live Demo Active</span>
+            </span>
             <button id="loom-walkthrough-btn" type="button" class="hidden pill-btn touch-target px-4 rounded-full text-xs font-semibold text-t-accent items-center gap-2">
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
               <span>Watch 60s Walkthrough &nearr;</span>
@@ -739,7 +745,7 @@
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div class="space-y-1.5">
               <p id="sec-gh-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">LIVE TELEMETRY &middot; @RISHIRAJ1308</p>
-              <h3 id="sec-gh-title" class="heading-display text-xl sm:text-2xl font-bold text-t-primary">The Shipping Pulse</h3>
+              <h3 id="sec-gh-title" class="heading-display text-xl sm:text-2xl font-bold text-t-primary">The Code Doesn&rsquo;t Lie.</h3>
             </div>
             <div class="flex flex-wrap items-center gap-2">
               <button id="gh-refresh-btn" type="button" class="pill-btn touch-target px-4 rounded-full font-mono text-[11px] text-t-secondary hover:text-t-accent inline-flex items-center gap-1.5">
@@ -794,7 +800,7 @@
                   <span id="gh-latest-time" class="font-mono text-[10px] text-t-muted">Live</span>
                 </div>
                 <div class="p-4 rounded-xl bg-black/25 border border-t-subtle space-y-1.5">
-                  <div id="gh-latest-repo" class="font-mono text-xs font-semibold text-t-gold break-all">Rishiraj1308/Curocity-the-Urban-ecosystem-ai</div>
+                  <div id="gh-latest-repo" class="font-mono text-xs font-semibold text-t-gold break-all">Rishiraj1308/CuroCity (Private Production Build)</div>
                   <p id="gh-latest-msg" class="text-xs sm:text-sm text-t-primary leading-relaxed">Fetching latest public push events from GitHub...</p>
                 </div>
               </div>
@@ -829,8 +835,8 @@
     <section id="playbook" class="doom-section-pad py-14 sm:py-20 px-4 sm:px-6 lg:px-10">
       <div class="max-w-6xl mx-auto space-y-10 reveal-up">
         <div class="max-w-2xl space-y-2">
-          <p id="sec-playbook-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">02 &middot; THE DOOMSDAY DOCTRINE</p>
-          <h2 id="sec-playbook-title" class="heading-display fluid-section-title font-bold text-t-primary">AI Ops Workflows &amp; Playbook</h2>
+          <p id="sec-playbook-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">ACT III &middot; THE 30-DAY DOCTRINE</p>
+          <h2 id="sec-playbook-title" class="heading-display fluid-section-title font-bold text-t-primary">Give me 30 days. Bottlenecks don&rsquo;t survive.</h2>
           <p class="text-sm sm:text-base text-t-secondary">Ground-zero ownership paired with modern AI leverage—zero hand-holding required.</p>
         </div>
 
@@ -892,8 +898,8 @@
     <section id="experience" class="doom-section-pad py-14 sm:py-20 px-4 sm:px-6 lg:px-10">
       <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal-up">
         <div class="lg:col-span-4 space-y-3 lg:sticky lg:top-28">
-          <p id="sec-track-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">03 &middot; THE IRON LEDGER</p>
-          <h2 id="sec-track-title" class="heading-display fluid-section-title font-bold text-t-primary">Battle-Tested Track Record</h2>
+          <p id="sec-track-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">ACT IV &middot; THE RECORD</p>
+          <h2 id="sec-track-title" class="heading-display fluid-section-title font-bold text-t-primary">Real skin in the game. Not theory.</h2>
           <p class="text-xs sm:text-sm text-t-secondary leading-relaxed">
             Every role below syncs automatically with the downloadable 1-page ATS A4 Resume.
           </p>
@@ -904,12 +910,12 @@
       </div>
     </section>
 
-    <!-- 04. CONTACT & AVAILABILITY (3 BALANCED COLUMNS — ZERO EDUCATION) -->
+    <!-- 04. CONTACT, HR CALLBACK & AVAILABILITY (ZERO EDUCATION) -->
     <section id="contact" class="doom-section-pad pt-14 pb-12 px-4 sm:px-6 lg:px-10">
       <div class="max-w-5xl mx-auto space-y-8 reveal-up">
         <div class="text-center space-y-3 max-w-2xl mx-auto">
-          <p id="sec-contact-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">04 &middot; SUMMON THE SOVEREIGN</p>
-          <h2 id="sec-contact-title" class="heading-display fluid-section-title font-bold text-t-primary">Direct Command Channel</h2>
+          <p id="sec-contact-eyebrow" class="font-mono text-xs uppercase tracking-[0.2em] text-t-accent font-semibold">FINAL ACT &middot; YOUR MOVE</p>
+          <h2 id="sec-contact-title" class="heading-display fluid-section-title font-bold text-t-primary">Need execution, not excuses? Let&rsquo;s talk.</h2>
           <p class="text-sm text-t-secondary">Direct lines—no gatekeepers. Open to Founder&rsquo;s Office, Operations, Vendor Ops &amp; B2B Growth roles.</p>
           <div class="pt-2 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
             <button type="button" data-recruiter-whatsapp class="btn-primary touch-target px-6 rounded-full text-xs sm:text-sm inline-flex items-center gap-2">
@@ -927,6 +933,38 @@
             <button type="button" data-copy-pitch class="pill-btn touch-target px-5 rounded-full text-xs sm:text-sm font-semibold text-t-gold">Copy 3-Line Pitch</button>
             <button type="button" data-open-resume class="pill-btn touch-target px-5 rounded-full text-xs sm:text-sm font-semibold">A4 Resume PDF</button>
           </div>
+        </div>
+
+        <!-- Compact 3-Field Quick HR / Founder Callback Form -->
+        <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.2em] text-t-accent font-semibold">Zero-Friction Recruiter Callback</div>
+              <h3 class="font-bold text-base sm:text-lg text-t-primary">Prefer a Quick Callback Instead of WhatsApp?</h3>
+            </div>
+            <span class="font-mono text-[10px] text-t-muted">Avg. response: &lt;2 hrs (IST)</span>
+          </div>
+
+          <form id="hr-callback-form" class="grid grid-cols-1 md:grid-cols-12 gap-3 items-end">
+            <!-- Honeypot field against spam bots -->
+            <input id="cb-hp" type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+            <div class="md:col-span-3">
+              <label for="cb-name" class="block font-mono text-[10px] uppercase text-t-muted mb-1">Name / Company *</label>
+              <input id="cb-name" type="text" required maxlength="100" placeholder="e.g. Aditi · Zepto" class="admin-input" />
+            </div>
+            <div class="md:col-span-4">
+              <label for="cb-contact" class="block font-mono text-[10px] uppercase text-t-muted mb-1">Phone or Work Email *</label>
+              <input id="cb-contact" type="text" required maxlength="120" placeholder="+91 98XXX... or name@company.com" class="admin-input" />
+            </div>
+            <div class="md:col-span-3">
+              <label for="cb-role" class="block font-mono text-[10px] uppercase text-t-muted mb-1">Role / Note (Optional)</label>
+              <input id="cb-role" type="text" maxlength="160" placeholder="Ops / Founder's Office" class="admin-input" />
+            </div>
+            <div class="md:col-span-2">
+              <button id="cb-submit-btn" type="submit" class="btn-primary touch-target w-full rounded-xl text-xs px-4">Request Call</button>
+            </div>
+          </form>
+          <p id="cb-status-msg" class="hidden font-mono text-[11px] text-t-accent"></p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -969,10 +1007,10 @@
     <footer class="border-t border-t-subtle mt-8 px-4 sm:px-6 lg:px-10 pt-6" style="background: var(--bg-nav); backdrop-filter: blur(14px);">
       <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-[11px] text-t-muted">
         <div class="flex items-center gap-2.5">
-          <span id="footer-stealth-trigger" class="select-none">&copy; 2026 <span id="footer-name">Rishiraj Mishra</span> &middot; New Delhi</span>
+          <span id="footer-stealth-trigger" class="select-none cursor-default">&copy; 2026 <span id="footer-name">Rishiraj Mishra</span> &middot; New Delhi</span>
         </div>
         <div id="footer-hint-text" class="text-center text-[10px] tracking-wider uppercase text-t-accent font-semibold">
-          PRESS V TO VIEW DOOM &middot; HOLD FOR ARCANE SURGE
+          PRESS V TO WITNESS DOOM &middot; HOLD FOR ARCANE SURGE
         </div>
         <div class="flex items-center gap-4">
           <span class="inline-flex items-center gap-1.5">
@@ -1037,7 +1075,7 @@
         <button id="close-admin-btn" type="button" class="pill-btn touch-target px-4 rounded-full text-xs font-semibold">Close</button>
       </div>
 
-      <!-- PIN Gate -->
+      <!-- PIN Gate (No Default PIN Hint) -->
       <div id="admin-pin-view" class="flex-1 overflow-y-auto p-6 flex flex-col justify-center max-w-sm mx-auto w-full space-y-5">
         <div class="text-center space-y-1.5">
           <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-t-accent font-semibold">Restricted Access</p>
@@ -1067,15 +1105,40 @@
     </div>
 
     <div class="flex-1 overflow-y-auto p-5 space-y-4">
-      <!-- TAB 1: PROFILE & LINKS -->
-      <div data-admin-panel="profile" class="space-y-3.5">
-        <div class="glass-card rounded-xl p-4 space-y-2.5">
-          <div class="font-mono text-[11px] font-semibold text-t-accent uppercase">Smart URL Theme Links</div>
-          <p class="text-xs text-t-secondary">Share the clean corporate link with HR/Naukri recruiters or the DOOM link with startup founders—same Vercel URL.</p>
-          <div class="flex flex-wrap gap-2 pt-0.5">
-            <button id="cms-copy-exec-link" type="button" class="btn-primary touch-target px-3.5 rounded-lg text-xs">Copy Corporate/HR Link (?mode=exec)</button>
-            <button id="cms-copy-doom-link" type="button" class="pill-btn touch-target px-3.5 rounded-lg text-xs font-semibold text-t-accent">Copy Founder/DOOM Link (?mode=doom)</button>
+      <!-- TAB 1: PROFILE, LINK BUILDER & WEBHOOK -->
+      <div data-admin-panel="profile" class="space-y-4">
+        <!-- Custom Application Link Builder -->
+        <div class="glass-card rounded-xl p-4 space-y-3 border-l-4" style="border-left-color: var(--accent-gold);">
+          <div class="font-mono text-[11px] font-semibold text-t-gold uppercase">Custom Application Link Builder</div>
+          <p class="text-xs text-t-secondary">Generate tailored links for Naukri, LinkedIn &amp; Wellfound—auto-shows company badge &amp; switches 30-day playbook.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <input id="lb-company" type="text" placeholder="Company (e.g. Zepto)" class="admin-input" />
+            <select id="lb-role" class="admin-input">
+              <option value="">Role: Default</option>
+              <option value="ops">Role: Ops &amp; Vendor</option>
+              <option value="founder">Role: Founder's Office</option>
+              <option value="sales">Role: B2B Sales</option>
+            </select>
+            <select id="lb-mode" class="admin-input">
+              <option value="exec">Theme: EXEC (HR/Corp)</option>
+              <option value="doom">Theme: DOOM (Founders)</option>
+              <option value="gold">Theme: GOLD (Dark Exec)</option>
+            </select>
           </div>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <code id="lb-preview" class="font-mono text-[10px] text-t-accent break-all flex-1"></code>
+            <button id="lb-copy-btn" type="button" class="btn-primary touch-target px-4 rounded-lg text-xs shrink-0">Copy Custom Link</button>
+          </div>
+        </div>
+
+        <!-- Google Apps Script Webhook URL (Sheet + Gmail Tracker) -->
+        <div class="glass-card rounded-xl p-4 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="font-mono text-[11px] font-semibold text-t-accent uppercase">Google Apps Script Webhook URL</div>
+            <button id="cms-test-webhook-btn" type="button" class="pill-btn px-3 py-1 rounded-lg font-mono text-[10px] text-t-accent">Test Webhook</button>
+          </div>
+          <input id="cms-webhook-url" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="admin-input font-mono text-xs" />
+          <p class="font-mono text-[10px] text-t-muted">Logs visits, clicks &amp; callback leads to your Google Sheet + Gmail automatically.</p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1219,7 +1282,7 @@
         <div class="glass-card rounded-xl p-4 space-y-2.5">
           <div class="font-mono text-[11px] font-semibold text-t-primary uppercase">3-Step GitHub &amp; Vercel Update Checklist</div>
           <ol class="text-xs text-t-secondary space-y-2 list-decimal pl-4 leading-relaxed">
-            <li>Click <strong>Save Preview</strong> (bottom-right) and then <strong>Export Updated index.html</strong> above.</li>
+            <li>Click <strong>Save Preview Live</strong> (bottom-right) and then <strong>Export Updated index.html</strong> above.</li>
             <li>Open your GitHub repository (<code class="font-mono text-t-accent">@Rishiraj1308</code>) and upload/replace <code class="font-mono text-t-primary">index.html</code>, then click <strong>Commit changes</strong>.</li>
             <li>Vercel automatically redeploys your live portfolio in ~30 seconds—every recruiter and founder sees your updated content immediately.</li>
           </ol>
@@ -1245,7 +1308,7 @@
   </div>
 
   <!-- =================================================================
-       APPLICATION JAVASCRIPT (BAKED CONFIG + EXPORT + WEBGL ENGINE)
+       APPLICATION JAVASCRIPT (AUTOMATIONS + BAKED CONFIG + WEBGL)
   ================================================================= -->
   <script>
     const PRISTINE_HTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
@@ -1254,10 +1317,10 @@
       'use strict';
 
       /* ===============================================================
-         1. PARSE BAKED-IN CONFIG & MERGE LOCALSTORAGE
+         1. PARSE BAKED-IN CONFIG, MERGE LOCALSTORAGE & URL PARAMS
       =============================================================== */
-      const STORAGE_KEY = 'rishi_baked_portfolio_v4';
-      const GH_CACHE_KEY = 'rishi_gh_cache_v4';
+      const STORAGE_KEY = 'rishi_baked_portfolio_v5';
+      const GH_CACHE_KEY = 'rishi_gh_cache_v5';
       const GH_CACHE_TTL = 15 * 60 * 1000;
       const PIN_HASH = 17210171;
       let pinFailCount = 0;
@@ -1283,10 +1346,7 @@
       }
 
       const DEFAULT_DATA = readBakedConfig();
-
-      function deepClone(obj) {
-        return JSON.parse(JSON.stringify(obj));
-      }
+      const deepClone = obj => JSON.parse(JSON.stringify(obj));
 
       function loadState() {
         const base = deepClone(DEFAULT_DATA);
@@ -1294,9 +1354,13 @@
           const raw = localStorage.getItem(STORAGE_KEY);
           if (!raw) return base;
           const saved = JSON.parse(raw);
+          const mergedLinks = Object.assign({}, base.links, saved.links || {});
+          if (!mergedLinks.webhookUrl && base.links && base.links.webhookUrl) {
+            mergedLinks.webhookUrl = base.links.webhookUrl;
+          }
           return {
             profile: Object.assign({}, base.profile, saved.profile || {}),
-            links: Object.assign({}, base.links, saved.links || {}),
+            links: mergedLinks,
             defaultTheme: saved.defaultTheme || base.defaultTheme || 'DOOM',
             visuals: Object.assign({}, base.visuals, saved.visuals || {}),
             showHeatmap: typeof saved.showHeatmap === 'boolean' ? saved.showHeatmap : !!base.showHeatmap,
@@ -1313,27 +1377,97 @@
       const escapeHtml = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
       const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
 
+      // Sanitized URL Parameter Parser (?for=Company&role=ops|founder|sales)
+      function parsePersonalization() {
+        try {
+          const sp = new URLSearchParams(window.location.search);
+          const rawFor = (sp.get('for') || '').replace(/[^\w\s.&'-]/g, '').trim().slice(0, 48);
+          const rawRole = (sp.get('role') || '').toLowerCase().trim();
+          const role = ['ops', 'founder', 'sales'].includes(rawRole) ? rawRole : 'ops';
+          return { company: rawFor, role };
+        } catch {
+          return { company: '', role: 'ops' };
+        }
+      }
+
+      const URL_CONTEXT = parsePersonalization();
+      const ACTIVE_COMPANY_TAG = URL_CONTEXT.company || 'Direct';
+      let activeRoleLens = URL_CONTEXT.role || 'ops';
+
+      // Apply Company Personalization Badge in Hero
+      if (URL_CONTEXT.company) {
+        const compBadge = document.getElementById('hero-company-badge');
+        const compText = document.getElementById('hero-company-text');
+        if (compBadge && compText) {
+          compText.textContent = 'PREPARED FOR ' + URL_CONTEXT.company.toUpperCase();
+          compBadge.classList.remove('hidden');
+          compBadge.classList.add('inline-flex');
+        }
+      }
+
+      // Non-Blocking Google Apps Script Webhook Engine (Zero UI Lag)
+      function getDeviceLabel() {
+        const w = window.innerWidth || 0;
+        const type = w < 640 ? 'Mobile' : (w < 1024 ? 'Tablet' : 'Desktop');
+        return type + ' (' + w + 'px)';
+      }
+
+      function sendToWebhook(payload, overrideUrl) {
+        const url = String(overrideUrl || (STATE.links && STATE.links.webhookUrl) || '').trim();
+        if (!url || !/^https:\/\/script\.google\.com\//i.test(url)) return Promise.resolve(false);
+        const body = JSON.stringify(payload);
+        try {
+          return fetch(url, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body,
+            keepalive: true
+          }).then(() => true).catch(() => {
+            try {
+              if (navigator.sendBeacon) {
+                return navigator.sendBeacon(url, new Blob([body], { type: 'text/plain;charset=utf-8' }));
+              }
+            } catch {}
+            return false;
+          });
+        } catch {
+          return Promise.resolve(false);
+        }
+      }
+
+      function trackPortfolioEvent(eventName) {
+        return sendToWebhook({
+          type: 'event',
+          event: eventName,
+          companyTag: ACTIVE_COMPANY_TAG,
+          roleLens: activeRoleLens,
+          theme: (typeof resolvedTheme === 'string' ? resolvedTheme : 'doom').toUpperCase(),
+          device: getDeviceLabel()
+        });
+      }
+
       /* ===============================================================
          2. THEME-EXCLUSIVE DUAL-COPY DICTIONARY (DOOM vs EXECUTIVE)
       =============================================================== */
       const COPY_DOOM = {
-        statusBadge: 'LATVERIAN EXECUTION PROTOCOL · OPEN FOR OPS',
-        heroEyebrow: 'ACT I · THE IRON MANDATE',
-        heroHeadline: 'Order from operational chaos. Systems that ship.',
-        heroSubheadline: 'Six years commanding real-world business operations, vendor armies, and P&L—now fused with AI-accelerated engineering to forge production MVPs without waiting for a dev squad.',
-        ctaPrimary: 'Enter CuroCity Protocol',
-        metrics: ['Commanded Ops', 'Daily Execution', 'CuroCity Shipped', 'AI Execution'],
-        aiEyebrow: '01 · CUROCITY PROTOCOL',
-        aiTitle: 'Shipped, Not Just Prompted',
+        statusBadge: 'NEW MASK. SAME EXECUTION. · DELHI NCR / REMOTE',
+        heroEyebrow: 'ACT I · WHEN SYSTEMS FAIL',
+        heroHeadline: "Chaos doesn't fix itself. I build the order.",
+        heroSubheadline: "Six years on the ground taught me one rule: strategy means nothing if it doesn't ship. Now I pair real-world ops with AI stacks to build what others only talk about.",
+        ctaPrimary: 'Inspect the Proof',
+        metrics: ['Commanded Ops', 'Daily Execution', 'Verticals Shipped', 'AI Execution'],
+        aiEyebrow: 'ACT II · PROOF OVER PROMISES',
+        aiTitle: 'Everyone talks AI. Very few ship.',
         ghEyebrow: 'LIVE TELEMETRY · @RISHIRAJ1308',
-        ghTitle: 'The Shipping Pulse',
-        playbookEyebrow: '02 · THE DOOMSDAY DOCTRINE',
-        playbookTitle: 'AI Ops Workflows & Playbook',
-        trackEyebrow: '03 · THE IRON LEDGER',
-        trackTitle: 'Battle-Tested Track Record',
-        contactEyebrow: '04 · SUMMON THE SOVEREIGN',
-        contactTitle: 'Direct Command Channel',
-        footerHint: 'PRESS V TO VIEW DOOM · HOLD FOR ARCANE SURGE'
+        ghTitle: "The Code Doesn't Lie.",
+        playbookEyebrow: 'ACT III · THE 30-DAY DOCTRINE',
+        playbookTitle: "Give me 30 days. Bottlenecks don't survive.",
+        trackEyebrow: 'ACT IV · THE RECORD',
+        trackTitle: 'Real skin in the game. Not theory.',
+        contactEyebrow: 'FINAL ACT · YOUR MOVE',
+        contactTitle: "Need execution, not excuses? Let's talk.",
+        footerHint: 'PRESS V TO WITNESS DOOM · HOLD FOR ARCANE SURGE'
       };
 
       const COPY_EXECUTIVE = {
@@ -1559,24 +1693,36 @@
       }
 
       document.getElementById('loom-walkthrough-btn')?.addEventListener('click', () => {
+        trackPortfolioEvent('Loom Walkthrough Click');
         if (STATE.links.loomUrl) window.open(STATE.links.loomUrl, '_blank', 'noopener,noreferrer');
       });
-      document.getElementById('copy-email-btn')?.addEventListener('click', () => copyToClipboard(STATE.links.email, 'Email'));
+      document.getElementById('copy-email-btn')?.addEventListener('click', () => {
+        trackPortfolioEvent('Copy Email');
+        copyToClipboard(STATE.links.email, 'Email');
+      });
+      document.getElementById('curocity-live-btn')?.addEventListener('click', () => trackPortfolioEvent('CuroCity Live Click'));
+      document.getElementById('card-curocity-link')?.addEventListener('click', () => trackPortfolioEvent('CuroCity Live Click'));
+      document.getElementById('cta-email-link')?.addEventListener('click', () => trackPortfolioEvent('Email Click'));
+      document.getElementById('card-email-link')?.addEventListener('click', () => trackPortfolioEvent('Email Click'));
 
       /* ===============================================================
-         5. ZERO-FRICTION RECRUITER BAR & ROLE-LENS 30-DAY PLAN
+         5. ZERO-FRICTION RECRUITER BAR, HR CALLBACK & ROLE-LENS PLAN
       =============================================================== */
       function openRecruiterWhatsApp() {
-        const msg = encodeURIComponent('Hi Rishiraj, saw your portfolio and would like to connect regarding a role.');
+        trackPortfolioEvent('WhatsApp Direct Click');
+        const tagNote = URL_CONTEXT.company ? ` at ${URL_CONTEXT.company}` : '';
+        const msg = encodeURIComponent(`Hi Rishiraj, saw your portfolio and would like to connect regarding a role${tagNote}.`);
         const num = String(STATE.links.whatsapp || '917002798508').replace(/\D/g, '');
         window.open(`https://wa.me/${num}?text=${msg}`, '_blank', 'noopener,noreferrer');
       }
 
       function openRecruiterCall() {
+        trackPortfolioEvent('Book Call Click');
         if (STATE.links.bookingUrl && STATE.links.bookingUrl.trim()) {
           window.open(STATE.links.bookingUrl.trim(), '_blank', 'noopener,noreferrer');
         } else {
-          const msg = encodeURIComponent('Hi Rishiraj, saw your portfolio and would like to book a quick 15-minute intro call. What time works for you?');
+          const tagNote = URL_CONTEXT.company ? ` (${URL_CONTEXT.company})` : '';
+          const msg = encodeURIComponent(`Hi Rishiraj, saw your portfolio and would like to book a quick 15-minute intro call${tagNote}. What time works for you?`);
           const num = String(STATE.links.whatsapp || '917002798508').replace(/\D/g, '');
           window.open(`https://wa.me/${num}?text=${msg}`, '_blank', 'noopener,noreferrer');
         }
@@ -1584,7 +1730,60 @@
 
       document.querySelectorAll('[data-recruiter-whatsapp]').forEach(b => b.addEventListener('click', openRecruiterWhatsApp));
       document.querySelectorAll('[data-recruiter-call]').forEach(b => b.addEventListener('click', openRecruiterCall));
-      document.querySelectorAll('[data-copy-pitch]').forEach(b => b.addEventListener('click', () => copyToClipboard(STATE.pitchText, '3-Line Pitch')));
+      document.querySelectorAll('[data-copy-pitch]').forEach(b => b.addEventListener('click', () => {
+        trackPortfolioEvent('Copy 3-Line Pitch');
+        copyToClipboard(STATE.pitchText, '3-Line Pitch');
+      }));
+
+      // 3-Field HR Callback Form Handler
+      document.getElementById('hr-callback-form')?.addEventListener('submit', async e => {
+        e.preventDefault();
+        const hp = document.getElementById('cb-hp')?.value || '';
+        if (hp.trim()) return; // Silent honeypot trap
+
+        const nameEl = document.getElementById('cb-name');
+        const contactEl = document.getElementById('cb-contact');
+        const roleEl = document.getElementById('cb-role');
+        const btn = document.getElementById('cb-submit-btn');
+        const statusEl = document.getElementById('cb-status-msg');
+
+        const name = (nameEl?.value || '').trim();
+        const contact = (contactEl?.value || '').trim();
+        const role = (roleEl?.value || '').trim() || 'Not specified';
+        if (!name || !contact) return;
+
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+
+        const webhookUrl = String((STATE.links && STATE.links.webhookUrl) || '').trim();
+        if (webhookUrl && /^https:\/\/script\.google\.com\//i.test(webhookUrl)) {
+          await sendToWebhook({
+            type: 'callback',
+            name,
+            contact,
+            role,
+            companyTag: ACTIVE_COMPANY_TAG,
+            theme: (typeof resolvedTheme === 'string' ? resolvedTheme : 'doom').toUpperCase()
+          });
+          if (nameEl) nameEl.value = '';
+          if (contactEl) contactEl.value = '';
+          if (roleEl) roleEl.value = '';
+          if (statusEl) {
+            statusEl.textContent = '✓ Request received! Rishiraj has been alerted and will reach out shortly.';
+            statusEl.classList.remove('hidden');
+          }
+          showToast('Callback request sent!');
+        } else {
+          const subj = encodeURIComponent(`Callback Request from ${name}`);
+          const body = encodeURIComponent(`Name/Company: ${name}\nContact: ${contact}\nRole/Note: ${role}\nTag: ${ACTIVE_COMPANY_TAG}`);
+          window.location.href = `mailto:${STATE.links.email}?subject=${subj}&body=${body}`;
+          if (statusEl) {
+            statusEl.textContent = 'Opening email draft to send your callback request...';
+            statusEl.classList.remove('hidden');
+          }
+        }
+
+        if (btn) { btn.disabled = false; btn.textContent = 'Request Call'; }
+      });
 
       const ROLE_LENS_DATA = {
         ops: {
@@ -1613,8 +1812,10 @@
         }
       };
 
-      function renderRoleLens(key) {
-        const data = ROLE_LENS_DATA[key] || ROLE_LENS_DATA.ops;
+      function renderRoleLens(key, logClick) {
+        const safeKey = ROLE_LENS_DATA[key] ? key : 'ops';
+        activeRoleLens = safeKey;
+        const data = ROLE_LENS_DATA[safeKey];
         const stepsEl = document.getElementById('role-lens-steps');
         if (stepsEl) {
           stepsEl.innerHTML = data.steps.map(s => `
@@ -1627,18 +1828,19 @@
         }
         setTxt('role-lens-proof', data.proof);
         document.querySelectorAll('.role-lens-tab').forEach(btn => {
-          const active = btn.getAttribute('data-role-lens') === key;
+          const active = btn.getAttribute('data-role-lens') === safeKey;
           btn.setAttribute('aria-selected', active ? 'true' : 'false');
           btn.classList.toggle('btn-primary', active);
           btn.classList.toggle('pill-btn', !active);
           btn.classList.toggle('font-semibold', !active);
         });
+        if (logClick) trackPortfolioEvent('Role Lens: ' + safeKey);
       }
 
       document.querySelectorAll('.role-lens-tab').forEach(btn => {
-        btn.addEventListener('click', () => renderRoleLens(btn.getAttribute('data-role-lens')));
+        btn.addEventListener('click', () => renderRoleLens(btn.getAttribute('data-role-lens'), true));
       });
-      renderRoleLens('ops');
+      renderRoleLens(activeRoleLens, false);
 
       /* ===============================================================
          6. MOBILE NAVIGATION DRAWER
@@ -1658,19 +1860,19 @@
         profile: { name: 'Rishiraj Mishra', public_repos: 6 },
         repos: [
           {
-            name: 'Curocity-the-Urban-ecosystem-ai',
+            name: 'CuroCity (Private Production Build)',
             description: 'Multi-vertical hyperlocal urban services MVP (Path, Genie, ResQ, Cure, Urban Experts, Event Vendors) built with Next.js 14, TypeScript & Firebase.',
             language: 'TypeScript',
             stargazers_count: 1,
             pushed_at: new Date().toISOString(),
-            html_url: 'https://github.com/Rishiraj1308/Curocity-the-Urban-ecosystem-ai',
+            html_url: '',
             homepage: 'https://curocity.vercel.app/'
           }
         ],
         events: [
           {
             type: 'PushEvent',
-            repo: { name: 'Rishiraj1308/Curocity-the-Urban-ecosystem-ai' },
+            repo: { name: 'Rishiraj1308/CuroCity (Private)' },
             created_at: new Date().toISOString(),
             payload: { commits: [{ message: 'Shipped CuroCity 6-vertical partner dispatch & Firestore security rules' }] }
           }
@@ -1697,7 +1899,7 @@
         const safeEvents = rawEvents.filter(e => e && !/cabzi/i.test(e.repo?.name || ''));
 
         setTxt('gh-display-name', profile.name || STATE.profile.name);
-        setTxt('gh-status-meta', isFallback ? 'Offline fallback active' : (fromCache ? 'Cached (15m TTL) · Live GitHub API' : 'Synced live from GitHub REST API'));
+        setTxt('gh-status-meta', isFallback ? 'Offline / private fallback active' : (fromCache ? 'Cached (15m TTL) · Live GitHub API' : 'Synced live from GitHub REST API'));
         setTxt('gh-repo-count', String(safeRepos.length || profile.public_repos || 1));
 
         const langCounts = {};
@@ -1713,7 +1915,7 @@
 
         const pushEv = safeEvents.find(e => e.type === 'PushEvent') || safeEvents[0] || GH_FALLBACK.events[0];
         const latestMsg = pushEv?.payload?.commits?.[0]?.message || (pushEv?.type ? pushEv.type.replace(/Event$/, ' activity') : 'Active repository shipping');
-        setTxt('gh-latest-repo', pushEv?.repo?.name || `${STATE.links.github}/Curocity-the-Urban-ecosystem-ai`);
+        setTxt('gh-latest-repo', pushEv?.repo?.name || `${STATE.links.github}/CuroCity`);
         setTxt('gh-latest-msg', latestMsg);
         setTxt('gh-latest-time', relativeTime(pushEv?.created_at));
         setTxt('gh-events-count', `${safeEvents.length} recent events`);
@@ -1727,7 +1929,8 @@
           }).join('');
         }
 
-        const sortedRepos = safeRepos.slice().sort((a, b) => (/curocity/i.test(b.name) ? 1 : 0) - (/curocity/i.test(a.name) ? 1 : 0)).slice(0, 6);
+        const reposToShow = safeRepos.length ? safeRepos : GH_FALLBACK.repos;
+        const sortedRepos = reposToShow.slice().sort((a, b) => (/curocity/i.test(b.name) ? 1 : 0) - (/curocity/i.test(a.name) ? 1 : 0)).slice(0, 6);
         const grid = document.getElementById('gh-repos-grid');
         if (grid) {
           grid.innerHTML = sortedRepos.map(r => {
@@ -1738,7 +1941,7 @@
                 <div class="space-y-2">
                   <div class="flex items-center justify-between gap-2">
                     <span class="font-mono text-[10px] uppercase tracking-wider ${isFlagship ? 'text-t-gold font-semibold' : 'text-t-accent'}">
-                      ${isFlagship ? '★ Flagship Repo' : escapeHtml(r.language || 'Repository')}
+                      ${isFlagship ? '★ Flagship Build' : escapeHtml(r.language || 'Repository')}
                     </span>
                     <span class="font-mono text-[10px] text-t-muted">★ ${r.stargazers_count || 0} &middot; ${relativeTime(r.pushed_at)}</span>
                   </div>
@@ -1748,7 +1951,7 @@
                 <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-t-subtle">
                   <span class="px-2 py-0.5 rounded-full pill-btn font-mono text-[10px]">${escapeHtml(r.language || 'Web')}</span>
                   <div class="flex items-center gap-3 font-mono text-[11px]">
-                    <a href="${escapeHtml(r.html_url)}" target="_blank" rel="noopener noreferrer" class="text-t-secondary hover:text-t-primary underline underline-offset-4">Repo &nearr;</a>
+                    ${r.html_url ? `<a href="${escapeHtml(r.html_url)}" target="_blank" rel="noopener noreferrer" class="text-t-secondary hover:text-t-primary underline underline-offset-4">Repo &nearr;</a>` : '<span class="text-t-muted">Private Repo</span>'}
                     ${liveUrl ? `<a href="${escapeHtml(liveUrl)}" target="_blank" rel="noopener noreferrer" class="text-t-accent font-semibold hover:underline underline-offset-4">Live &nearr;</a>` : ''}
                   </div>
                 </div>
@@ -2446,11 +2649,19 @@
          11. MODALS: A4 RESUME, COMMAND PALETTE (⌘K) & STEALTH CONSOLE
       =============================================================== */
       const resumeModal = document.getElementById('resume-modal');
-      const openResume = () => { closeDrawer(); resumeModal?.classList.remove('hidden'); resumeModal?.classList.add('flex'); document.body.style.overflow = 'hidden'; };
+      const openResume = () => {
+        closeDrawer();
+        trackPortfolioEvent('A4 Resume Opened');
+        resumeModal?.classList.remove('hidden'); resumeModal?.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      };
       const closeResume = () => { resumeModal?.classList.add('hidden'); resumeModal?.classList.remove('flex'); document.body.style.overflow = ''; };
       document.querySelectorAll('[data-open-resume]').forEach(b => b.addEventListener('click', openResume));
       document.getElementById('close-resume-btn')?.addEventListener('click', closeResume);
-      document.getElementById('print-resume-btn')?.addEventListener('click', () => window.print());
+      document.getElementById('print-resume-btn')?.addEventListener('click', () => {
+        trackPortfolioEvent('A4 Resume Printed');
+        window.print();
+      });
       resumeModal?.addEventListener('click', e => { if (e.target === resumeModal) closeResume(); });
 
       // Command Palette (No Admin entry)
@@ -2461,13 +2672,13 @@
         { label: 'Jump to 01 · CuroCity Flagship & GitHub Pulse', hint: 'Section', keys: 'curocity ai proof github case study', action: () => document.getElementById('curocity')?.scrollIntoView({ behavior: 'smooth' }) },
         { label: 'Jump to 02 · AI Ops Playbook & 30-Day Plan', hint: 'Section', keys: 'playbook workflows ops 30 day', action: () => document.getElementById('playbook')?.scrollIntoView({ behavior: 'smooth' }) },
         { label: 'Jump to 03 · Track Record (Experience)', hint: 'Section', keys: 'track record experience', action: () => document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' }) },
-        { label: 'Jump to 04 · Contact & Availability', hint: 'Section', keys: 'contact email linkedin whatsapp', action: () => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }) },
+        { label: 'Jump to 04 · Contact & Quick Callback', hint: 'Section', keys: 'contact email linkedin whatsapp callback', action: () => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }) },
         { label: 'Toggle View Doom (Cinema Peek / Hide UI)', hint: 'Hotkey V', keys: 'view doom cinema peek hide ui', action: () => { applyTheme('doom'); toggleCinemaPeek(); } },
         { label: 'Download 1-Page ATS A4 Resume (PDF)', hint: 'Print', keys: 'resume pdf cv', action: openResume },
         { label: 'WhatsApp Direct (+91 70027 98508)', hint: 'Recruiter', keys: 'whatsapp chat message', action: openRecruiterWhatsApp },
         { label: 'Book 15-Min Intro Call', hint: 'Recruiter', keys: 'book call schedule', action: openRecruiterCall },
-        { label: 'Copy 3-Line Recruiter Pitch', hint: 'Clipboard', keys: 'copy pitch summary recruiter', action: () => copyToClipboard(STATE.pitchText, '3-Line Pitch') },
-        { label: 'Copy Direct Email (rishirajmishraaaa@gmail.com)', hint: 'Clipboard', keys: 'copy email mail', action: () => copyToClipboard(STATE.links.email, 'Email') },
+        { label: 'Copy 3-Line Recruiter Pitch', hint: 'Clipboard', keys: 'copy pitch summary recruiter', action: () => { trackPortfolioEvent('Copy 3-Line Pitch'); copyToClipboard(STATE.pitchText, '3-Line Pitch'); } },
+        { label: 'Copy Direct Email (rishirajmishraaaa@gmail.com)', hint: 'Clipboard', keys: 'copy email mail', action: () => { trackPortfolioEvent('Copy Email'); copyToClipboard(STATE.links.email, 'Email'); } },
         { label: 'Switch Theme: DOOM / GOLD / LIGHT', hint: 'Theme', keys: 'theme doom gold light executive', action: () => { const next = THEME_MODES[(THEME_MODES.indexOf(themeMode) + 1) % THEME_MODES.length]; applyTheme(next); } }
       ];
       let filteredCmds = COMMANDS.slice(), cmdIdx = 0;
@@ -2501,14 +2712,14 @@
         cmdIdx = 0; renderCmdk();
       });
 
-      // Restricted Console (Mounted from <template> ONLY when unlocked)
+      // Stealth Owner Console (Mounted from <template> ONLY after PIN unlock)
       const adminModal = document.getElementById('admin-modal');
       const pinView = document.getElementById('admin-pin-view');
       const dashHost = document.getElementById('admin-dash-host');
       const dashTpl = document.getElementById('admin-dash-template');
       let adminUnlocked = false;
 
-      // Stealth 5-tap trigger on copyright text (for mobile & mouse without visible lock icon)
+      // Stealth 5-tap trigger on copyright text (no visible lock icon)
       let stealthTaps = 0;
       let stealthTimer = null;
       document.getElementById('footer-stealth-trigger')?.addEventListener('click', () => {
@@ -2522,6 +2733,20 @@
         }
       });
 
+      function updateLinkBuilderPreview() {
+        const base = window.location.href.split('?')[0].split('#')[0];
+        const comp = (document.getElementById('lb-company')?.value || '').trim();
+        const role = (document.getElementById('lb-role')?.value || '').trim();
+        const mode = (document.getElementById('lb-mode')?.value || 'exec').trim();
+        const params = new URLSearchParams();
+        if (mode) params.set('mode', mode);
+        if (comp) params.set('for', comp);
+        if (role) params.set('role', role);
+        const fullUrl = base + '?' + params.toString();
+        setTxt('lb-preview', fullUrl);
+        return fullUrl;
+      }
+
       function bindAdminDashEvents() {
         document.getElementById('admin-lock-session-btn')?.addEventListener('click', () => {
           adminUnlocked = false; updateAdminUI(); showToast('Session locked');
@@ -2533,6 +2758,33 @@
             document.querySelectorAll('[data-admin-tab]').forEach(t => t.classList.toggle('active', t === tab));
             document.querySelectorAll('[data-admin-panel]').forEach(p => p.classList.toggle('hidden', p.getAttribute('data-admin-panel') !== k));
           });
+        });
+
+        // Link Builder live preview & copy
+        ['lb-company', 'lb-role', 'lb-mode'].forEach(id => {
+          document.getElementById(id)?.addEventListener('input', updateLinkBuilderPreview);
+          document.getElementById(id)?.addEventListener('change', updateLinkBuilderPreview);
+        });
+        document.getElementById('lb-copy-btn')?.addEventListener('click', () => {
+          copyToClipboard(updateLinkBuilderPreview(), 'Custom Application Link');
+        });
+
+        // Test Webhook button
+        document.getElementById('cms-test-webhook-btn')?.addEventListener('click', async () => {
+          const url = (document.getElementById('cms-webhook-url')?.value || '').trim();
+          if (!url || !/^https:\/\/script\.google\.com\//i.test(url)) {
+            showToast('Paste a valid Google Apps Script /exec URL first');
+            return;
+          }
+          await sendToWebhook({
+            type: 'event',
+            event: 'Admin Webhook Test',
+            companyTag: 'AdminConsole',
+            roleLens: activeRoleLens,
+            theme: resolvedTheme.toUpperCase(),
+            device: getDeviceLabel()
+          }, url);
+          showToast('Test ping sent! Check your Sheet & Gmail.');
         });
 
         document.getElementById('cms-smoke-slider')?.addEventListener('input', e => {
@@ -2551,14 +2803,6 @@
         document.getElementById('cms-add-role-btn')?.addEventListener('click', () => {
           STATE.experience.unshift({ role: 'New Role', company: 'Company', location: 'Delhi NCR', period: '2026 – Present', bullets: ['Key achievement or operational metric.'] });
           renderAdminRoles();
-        });
-        document.getElementById('cms-copy-exec-link')?.addEventListener('click', () => {
-          const base = window.location.href.split('?')[0].split('#')[0];
-          copyToClipboard(base + '?mode=exec', 'Corporate/HR Link (?mode=exec)');
-        });
-        document.getElementById('cms-copy-doom-link')?.addEventListener('click', () => {
-          const base = window.location.href.split('?')[0].split('#')[0];
-          copyToClipboard(base + '?mode=doom', 'Founder/DOOM Link (?mode=doom)');
         });
         document.getElementById('cms-force-gh-btn')?.addEventListener('click', () => fetchGitHubData(true));
 
@@ -2618,6 +2862,7 @@
           dashHost?.classList.remove('hidden'); dashHost?.classList.add('flex');
           if (status) status.textContent = 'Owner session unlocked';
           populateAdminFields();
+          updateLinkBuilderPreview();
         } else {
           if (dashHost) {
             dashHost.innerHTML = '';
@@ -2737,6 +2982,7 @@
         setV('cms-linkedin', STATE.links.linkedin);
         setV('cms-gh-user', STATE.links.github);
         setV('cms-curocity-url', STATE.links.curocityUrl);
+        setV('cms-webhook-url', STATE.links.webhookUrl);
         setV('cms-default-theme', (STATE.defaultTheme || 'DOOM').toUpperCase());
 
         const hm = document.getElementById('cms-show-heatmap');
@@ -2775,6 +3021,7 @@
         STATE.links.linkedin = getV('cms-linkedin') || DEFAULT_DATA.links.linkedin;
         STATE.links.github = getV('cms-gh-user') || DEFAULT_DATA.links.github;
         STATE.links.curocityUrl = getV('cms-curocity-url') || DEFAULT_DATA.links.curocityUrl;
+        STATE.links.webhookUrl = getV('cms-webhook-url');
         STATE.defaultTheme = getV('cms-default-theme') || 'DOOM';
         STATE.showHeatmap = !!document.getElementById('cms-show-heatmap')?.checked;
         if (rows.length) STATE.experience = rows;
@@ -2798,7 +3045,7 @@
       });
 
       /* ===============================================================
-         12. BOOTSTRAP ON WINDOW LOAD (URL QUERY OVERRIDES)
+         12. BOOTSTRAP ON WINDOW LOAD (URL QUERY OVERRIDES + VISIT LOG)
       =============================================================== */
       function resolveInitialTheme() {
         try {
@@ -2818,6 +3065,13 @@
         hydrateArtworks();
         fetchGitHubData(false);
         animate();
+        try {
+          const visitKey = 'rishi_visit_logged_' + ACTIVE_COMPANY_TAG;
+          if (!sessionStorage.getItem(visitKey)) {
+            sessionStorage.setItem(visitKey, '1');
+            trackPortfolioEvent('Visit');
+          }
+        } catch {}
       });
     })();
   </script>
