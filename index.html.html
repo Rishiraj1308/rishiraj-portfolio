@@ -41,9 +41,9 @@
     "linkedin": "https://www.linkedin.com/in/rishiraaaaaj/",
     "github": "Rishiraj1308",
     "curocityUrl": "https://curocity.vercel.app/",
-    "bookingUrl": "",
+    "bookingUrl": "https://cal.com/rishiraj-mishra-htfsxl/15min",
     "loomUrl": "",
-    "webhookUrl": "https://script.google.com/macros/s/AKfycbxta0dMOHlAzAWgFyNzvkM1ongBkkotMph6ezGHn7V9AAozavZtZJRHgL2gMmdAbLoJ/exec"
+    "webhookUrl": "https://script.google.com/macros/s/AKfycbw4kzo0E8ubG08FBjl4frU5Z3il54RSXzleeb5CJeVKe3fQx2VupLqX5zpx7IqTgYFv/exec"
   },
   "defaultTheme": "DOOM",
   "visuals": {
@@ -1355,8 +1355,14 @@
           if (!raw) return base;
           const saved = JSON.parse(raw);
           const mergedLinks = Object.assign({}, base.links, saved.links || {});
-          if (!mergedLinks.webhookUrl && base.links && base.links.webhookUrl) {
+          if (
+            !mergedLinks.webhookUrl ||
+            /AKfycbxta0dMOHlAzAWgFyNzvkM1ongBkkotMph6ezGHn7V9AAozavZtZJRHgL2gMmdAbLoJ/i.test(mergedLinks.webhookUrl)
+          ) {
             mergedLinks.webhookUrl = base.links.webhookUrl;
+          }
+          if (!mergedLinks.bookingUrl && base.links && base.links.bookingUrl) {
+            mergedLinks.bookingUrl = base.links.bookingUrl;
           }
           return {
             profile: Object.assign({}, base.profile, saved.profile || {}),
